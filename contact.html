@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact North Star Bakery or place an order for pickup.">
     <title>Contact | North Star Bakery</title>
 </head>
 <body>
@@ -22,12 +23,43 @@
 
     <main id="main">
         <h1>Contact</h1>
-        <!-- page content goes here -->
+
+        <form>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name">
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email">
+
+            <label for="pickup">Pickup Date</label>
+            <input type="date" id="pickup" name="pickup">
+
+            <label for="request">Request Type</label>
+             <select> 
+                <option value="preorder">Pre-order</option>
+                <option value="General question">General Question</option>
+             </select>
+
+            <label for="items">Item Details</label>
+            <textarea name="items" id="items"></textarea>
+
+            <label for="allergies">Allergy Notes</label>
+            <textarea name="allergies" id="allergies"></textarea>
+
+            <button type="submit">Send Request</button>
+
+        </form>
+
     </main>
 
     <footer>
-        <p>&copy; 2026 North Star Bakery</p>
-        <!-- address, hours, or other closing info from the client -->
+        <p>&copy; 2026 North Star Bakery</p> 
+        <address>
+            123 Main Street<br>
+            Anytown, USA 12345<br>
+            Phone: <a href="tel:+12433323398">(555)555-5555</a><br>
+            Email: <a href="mailto:info@northstarbakery.com">info@northstarbakery.com</a>
+        </address>
     </footer>
 
 </body>
