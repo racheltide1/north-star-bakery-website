@@ -25,21 +25,22 @@
         <h1>Contact</h1>
 
         <form>
+            <fieldset>
+                <legend>Order or Ask</legend>
             <label for="name">Name</label>
             <input type="text" id="name" name="name">
 
             <label for="email">Email</label>
-            <input type="email" id="email" name="email">
+            <input type="email" id="email" name="email" required>
 
             <label for="pickup">Pickup Date</label>
-            <input type="date" id="pickup" name="pickup">
+            <input type="date" id="pickup" name="pickup" required>
 
             <label for="request">Request Type</label>
-             <select> 
+             <select id="request" name="request"> 
                 <option value="preorder">Pre-order</option>
                 <option value="General question">General Question</option>
-             </select>
-
+            </select>
             <label for="items">Item Details</label>
             <textarea name="items" id="items"></textarea>
 
@@ -47,8 +48,23 @@
             <textarea name="allergies" id="allergies"></textarea>
 
             <button type="submit">Send Request</button>
+            </fieldset>
 
         </form>
+
+        <h3>Our Hours</h3>
+        <p>Monday through friday: 7am - 6pm<br>
+        Saturday: 8am - 4pm<br>
+        Sunday: Closed</p>
+
+        <h3>Location:</h3>
+        <address>
+            123 Main Street<br>
+            Anytown, USA 12345<br>
+            Phone: <a href="tel:+15555555555">(555)555-5555</a><br>
+            Email: <a href="mailto:info@northstarbakery.com">info@northstarbakery.com</a>
+        </address></section>
+
 
     </main>
 
@@ -57,7 +73,7 @@
         <address>
             123 Main Street<br>
             Anytown, USA 12345<br>
-            Phone: <a href="tel:+12433323398">(555)555-5555</a><br>
+            Phone: <a href="tel:+12433323398">(124)332-3398</a><br>
             Email: <a href="mailto:info@northstarbakery.com">info@northstarbakery.com</a>
         </address>
     </footer>
